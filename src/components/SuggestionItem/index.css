@@ -1,0 +1,18 @@
+.search-items-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.search-result-text {
+  font-size: 16px;
+  color: #475569;
+  font-family: 'Roboto';
+}
+
+.diagonal-arrow-left {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
